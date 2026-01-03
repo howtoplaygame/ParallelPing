@@ -1,12 +1,5 @@
 # Binaries
-build/
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-parallelping
-parallelping-*
+
 
 # Test binary
 *.test
